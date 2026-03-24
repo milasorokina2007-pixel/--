@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Сцена 1 — Бал</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="fade-in">
+
+<div class="container">
+
+    <img src="scene1.jpg" alt="Бал" class="scene-img">
+
+    <div class="text">
+        <p>
+            Бал в поместье. Свет свечей, шелка платьев, запах роз.
+            <br><br>
+            К тебе подходит сэр Уиллоуби Паттерн — богат, красив, обаятелен. 
+            Он говорит о тебе как о «самой прекрасной девушке в зале». 
+            Его взгляд не отрывается от твоего лица.
+            <br><br>
+            Но он не спрашивает, любишь ли ты танцевать. 
+            Не спрашивает, что ты читаешь. 
+            Он говорит о тебе. О своих чувствах. О своих планах.
+            <br><br>
+            Что делаешь?
+        </p>
+    </div>
+
+    <div class="choices">
+        <a href="scene2a.html" class="btn red">Увлечена — он же идеал</a>
+        <a href="scene2b.html" class="btn red">Смущена, но молчу</a>
+        <a href="scene2v.html" class="btn gold">Спрашиваю о нём самом</a>
+    </div>
+
+</div>
+
+<script>
+document.querySelectorAll("a").forEach(link => {
+    link.addEventListener("click", function(e) {
+        e.preventDefault();
+        document.body.classList.add("fade-out");
+        setTimeout(() => {
+            window.location = this.href;
+        }, 400);
+    });
+});
+</script>
+
+</body>
+</html>
